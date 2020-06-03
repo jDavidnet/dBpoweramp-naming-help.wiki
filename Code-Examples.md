@@ -44,3 +44,19 @@ Depending on your configuration, the year field is sometimes rendered as yyyy mm
 ```
 [GRAB]1,4,[year][]
 ```
+
+### Uppercase the first letter of an Artist, Band or Album
+#### Code Example
+```
+[UPPER][GRAB]1,1,[artist][][][LOWER][GRAB]2,,[artist][][]
+```
+
+### Make a Folder of the first letter of an Artist
+```
+A\Aerosmith
+M\Madonna
+```
+#### Code Example
+```
+[GRAB]1,1,[artist][]\[artist]
+```
