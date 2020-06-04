@@ -4,10 +4,10 @@ A guide to use the Dynamic Naming Syntax and Tools in dBpoweramp.
 [dBpoweramp Music Converter & CD Ripper](https://www.dbpoweramp.com/) - Is a powerful audio management application and utility to batch rip, tag, and convert audio, video, and images.  It supports all of the major codecs, has a rich plugin interface, and is scriptable.  A companion app, PerfectTUNES, can help add missing Album Art covers, edit ID Tags, remove duplicate tracks, and compare your CD audio rip to an online database.
 
 #### Table of Contents
- * [Function Summary](/Function-Summary)
- * [Common Tags, Values, Variables](/Common-Tag---Value---Variables)
- * [Code Examples](/Code-Examples)
- * [FAQ](/FAQ)
+ * [Function Summary](./Function-Summary)
+ * [Common Tags, Values, Variables](./Common-Tag---Value---Variables)
+ * [Code Examples](./Code-Examples)
+ * [FAQ](./FAQ)
 
 ## Intro
 The dBpoweramp Dynamic Naming feature provides a powerful but limited scriptable naming interface.  It's language seems to be a cross between a templating engine, and a functional scripting language.  This documentation hopes to improve on the software's documentation and enable more users to create the audio ontologies they desire.
