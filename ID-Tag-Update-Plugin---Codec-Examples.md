@@ -44,3 +44,8 @@ Add Christmas to [Genre List or Multiple Genre](https://forum.dbpoweramp.com/sho
 IFCONTAINS Album=Christmas
 SET Genre=Christmas;[genre]
 ```
+or depending on your library/ music player
+```
+IFCONTAINS Album=Christmas
+SET Genre=Christmas/[genre]
+```
