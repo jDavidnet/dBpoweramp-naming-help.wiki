@@ -39,7 +39,7 @@ Set Genre to **only** Christmas
 IFCONTAINS Album=Christmas
 SET Genre=Christmas
 ```
-Add Christmas to Genre List
+Add Christmas to [Genre List or Multiple Genre](https://forum.dbpoweramp.com/showthread.php?22593-Multiple-Genre/)
 ```
 IFCONTAINS Album=Christmas
 SET Genre=Christmas;[genre]
