@@ -60,3 +60,29 @@ M\Madonna
 ```
 [GRAB]1,1,[artist][]\[artist]
 ```
+
+### Pad Disc Number or Track Number
+To zero pad a disc or track number to (2) places, use ASCII Char #`48` for `0`
+```
+01
+```
+#### Code Example
+```
+[SETLEN]2,48,,[disc][]
+```
+
+### Decade Folders ( ie. 1980's )
+To make a decades folder, and hash albums from years like 1995, 1984, 2007 into respectively `1990's`, `1980's`, and `2000's`
+#### Code Example
+```
+[SETLEN]3,32,32,[year][]0's
+```
+
+### Unique Unknown Artist
+To get a unique Artist folder for missing metadata; first configure dBpoweramp to insert `Unknown Artist`.  Then, you can catch `Unknown Artist` and insert it's unique `cddb_id`.  This will generate string as a unique artist for that disc.
+
+This can also be used to create a unique album ID for either an unknown artist, or unknown album title.
+#### Code Example
+```
+[IFEQUALS]artist,Unknown Artist,Unknown Artist ([cddb_id)[]
+```
