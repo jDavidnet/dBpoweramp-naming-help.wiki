@@ -17,12 +17,12 @@ It's sometimes useful to sort band names by the 2nd word, skipping a common word
     album artist,
     [IFEQUALS]
         album artist,
-        The [DEL]1,4,[album artist][],
+        The[DEL]1,4,[album artist][],
         [TRIM][DEL]1,4,[album artist][], The[]
     [],
     [IFEQUALS]
         artist,
-        The [DEL]1,4,[artist][],
+        The[DEL]1,4,[artist][],
         [TRIM][DEL]1,4,[artist][], The[]
     []
 []
