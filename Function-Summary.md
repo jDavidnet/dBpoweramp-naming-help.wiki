@@ -40,7 +40,7 @@ Do basic comparisons and control flow.
 |	---			|	---     | 	---     														|
 |	IFEQUALS	|   **`tag, equals, string`**  |    if **`tag`** value == **`equals`** value, then include string		|
 |	IF!EQUALS	|   **`tag, equals, string`**  |	if **`tag`** value != **`equals`** value, then include string		|
-|	IF			|   **`tag, condition, match, stringmatch, stringnomatch`**  |compares a **`tag`** with a **`condition`**(`=, len<len>, len=<len> `), then includes either the **`stringmatch`** or **`stringnomatch`** string	|
+|	IF			|   **`string1, condition, string2, stringmatch, stringnomatch`**  |compares a **`string1`** with a **`condition`**(`=, len<len>, len=<len> `) to **`string2`**, then includes either the **`stringmatch`** or **`stringnomatch`** string	|
 |	IFVALUE		|   **`tag, strifvalue, strnovalue`**  |    tests if **`tag`** is null, and includes **`strifvalue`** or **`strnovalue`**	|
 
 ### File System / Folder Functions
